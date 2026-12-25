@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: karpenter-test
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: karpenter-test
+  template:
+    metadata:
+      labels:
+        app: karpenter-test
+    spec:
+      containers:
+        - name: test
+          image: public.ecr.aws/docker/library/nginx:latest
+          resources:
+            requests:
+              cpu: "2"
+              memory: "2Gi"
