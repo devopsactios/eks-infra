@@ -1,3 +1,3 @@
-#public_access_cidrs = ["152.57.159.21/32"]
+public_access_cidrs = ["152.57.178.218/32"]
 
 # update public ip here

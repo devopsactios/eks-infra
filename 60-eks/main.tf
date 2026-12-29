@@ -8,6 +8,7 @@ module "eks" {
    private_subnet_ids         = local.private_subnet_ids
    cluster_security_group_ids = [local.eks_control_plane_sg_id]
    node_security_group_ids    = [local.eks_node_sg_id]
+   public_access_cidrs = var.public_access_cidrs
 
     node_instance_types = ["t3.medium"]
     node_capacity_type  = "ON_DEMAND"
